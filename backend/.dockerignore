@@ -1,0 +1,7 @@
+target
+*.md
+.git
+.gitignore
+clearwork_db.*
+.DS_Store
+
